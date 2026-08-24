@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Patient's Purpose Project connects compassionate care with practical support for patients and their families.">
+  <title>Patient's Purpose Project | Care with purpose</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Patient's Purpose Project home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+      <span>Patient's<br><strong>Purpose Project</strong></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#purpose">Purpose</a>
+      <a href="#updates">Updates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#contact">Connect with us <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">☰</button>
+  </header>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#purpose">Purpose</a><a href="#updates">Updates</a><a href="#contact">Contact</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero page-grid" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A nonprofit for the whole patient</p>
+        <h1 id="hero-title">Care should meet people <em>where they are.</em></h1>
+        <p class="hero-intro">Patient's Purpose Project brings compassion, practical resources, and a steady hand to patients and families navigating medical care.</p>
+        <a class="primary-button" href="#purpose">Discover our purpose <span aria-hidden="true">↓</span></a>
+        <div class="hero-note"><span class="note-line"></span><span>Making every step feel a little less alone.</span></div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image" role="img" aria-label="A patient and caregiver holding hands in a moment of support"></div>
+        <div class="image-caption"><span class="caption-number">01</span><span>Presence is part of care.</span></div>
+        <div class="hero-stamp" aria-hidden="true"><span>Care</span><span>with</span><strong>purpose</strong></div>
+      </div>
+    </section>
+
+    <section id="purpose" class="purpose section-band" aria-labelledby="purpose-title">
+      <div class="section-kicker"><span>01</span><span class="kicker-rule"></span><span>Our purpose</span></div>
+      <div class="purpose-layout">
+        <div><h2 id="purpose-title">The human side of<br><em>healing.</em></h2></div>
+        <div class="purpose-content"><p class="large-copy">We believe no one should have to navigate illness without support, clarity, or dignity.</p><p class="body-copy">Our team is building a community where patients and their loved ones can find practical help and genuine connection at every stage of the journey.</p><div class="purpose-placeholder"><span>YOUR PURPOSE STATEMENT</span><span>+</span></div></div>
+      </div>
+    </section>
+
+    <section id="updates" class="updates page-grid" aria-labelledby="updates-title">
+      <div class="updates-heading"><div class="section-kicker"><span>02</span><span class="kicker-rule"></span><span>From the project</span></div><h2 id="updates-title">Small steps.<br><em>Real impact.</em></h2><p>Notes from our work, our community, and the people who make this mission possible.</p></div>
+      <div class="updates-list">
+        <article class="update-item"><div class="update-meta"><span>Update 01</span><span>•</span><span>Coming soon</span></div><h3>Your first update title goes here</h3><p>Add a story, announcement, or note from your team.</p><a href="#contact" aria-label="Read update one">Read more <span>↗</span></a></article>
+        <article class="update-item"><div class="update-meta"><span>Update 02</span><span>•</span><span>Coming soon</span></div><h3>Share the work behind the mission</h3><p>Keep supporters close to the progress you are making.</p><a href="#contact" aria-label="Read update two">Read more <span>↗</span></a></article>
+        <div class="updates-placeholder"><span>More stories to come</span><span aria-hidden="true">+</span></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-band" aria-labelledby="contact-title">
+      <div class="section-kicker"><span>03</span><span class="kicker-rule"></span><span>Stay connected</span></div>
+      <div class="contact-layout"><div><h2 id="contact-title">Let’s make care<br><em>more human.</em></h2><p class="contact-copy">Whether you’re looking for support, want to lend a hand, or simply want to learn more, we’d love to hear from you.</p><div class="contact-details"><a href="mailto:hello@patientspurpose.org">hello@patientspurpose.org</a><span>Based in your community, serving wherever care is needed.</span></div></div><form class="contact-form"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Jane Smith" required><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="jane@example.com" required><label for="message">How can we help?</label><textarea id="message" name="message" rows="3" placeholder="Tell us a little more..."></textarea><button class="primary-button" type="submit">Send a message <span aria-hidden="true">↗</span></button><p class="form-status" role="status" aria-live="polite"></p></form></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span>Patient's <strong>Purpose Project</strong></span></a><p>Care with purpose, one person at a time.</p><span class="copyright">© 2025 Patient's Purpose Project</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
